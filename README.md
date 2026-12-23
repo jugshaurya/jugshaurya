@@ -15,7 +15,9 @@
 
 ### Experience/Achievements/Recent Failures
 
--   Working as a **Sénior Software Engineer** @Info Edge Ltd. (naukri.com -> firstnaukri.com)
+-   Working as **Member of Technical Staff II @Adobe** (Aug 2026 – present): building **RAG pipelines** for AI-powered learning experiences, serverless apps on **AWS Lambda + CloudFront**, and startup-performance / SSR work.
+-   Previously **Senior Software Engineer @Info Edge** (Naukri Campus, Jul 2023 – Aug 2026): led recruiter-side frontend architecture, improved **INP by 38% and CLS by 95%** across 10+ high-traffic pages, built Java/Spring Boot subscription APIs handling 10K+ transactions.
+-   **LeetCode Guardian** (max rating **2244**, top 1%), best weekly ranks **394** and **460** among 40K+ participants.
 -   I completed my **M.C.A Computer Science** from the University of Delhi, Department of Computer Science.
 -   **Open source contributor** at
     -   [**@react-native-elements**](https://github.com/react-native-elements) : Last Contribution in 2021 end, [**9 Merged PRs**](https://github.com/react-native-elements/playground/commits?author=jugshaurya) + [**1 Merged PRs**](https://github.com/react-native-elements/react-native-elements/commits?author=jugshaurya) , 5+ Pending PR so far.
@@ -23,14 +25,13 @@
         -   [**Ranked 6th in BOSS'20**](https://boss.codingblocks.com/leaderboard/2020)
 -   Cleared **Gate'21 with AIR 2547**.
 -   **Ranked 632** in Google Roung H 2022, Google Kickstart.
--   **Ranked 1057** in Biweekly Contest 128, Leetcode.
 -   Udacity Nanodegree Graduate | React
 -   **Recent Failure: GSOC'21**. Couldn't get a slot. Will try again someday💎 as now it is open to everyone and not just students.
 
 ## About me
 
--   🔭 I’m currently working on _C++, Data Structures & Algorithms, developing skills, JavaScript, side projects, and open-source_.
--   🌱 I’m currently learning anything related to _Javascript, GraphQL, React, Competitive Programming, and Problem Solving._
+-   🔭 I’m currently working on _GenAI / RAG systems, agentic AI, AWS serverless, and advanced DSA_.
+-   🌱 I’m currently learning _backend in Node and Java, Low-Level and High-Level System Design, distributed systems, and DevOps (Docker, Kubernetes, Jenkins, ArgoCD, Terraform)_.
 -   🤔 Anyone looking for help can reach out.
 -   📫 How to contact me: Feel free to email me at: **shauryasinghal84@gmail.com**
 -   📫 Visit my Portfolio - [https://jugshaurya.vercel.app/](https://jugshaurya.vercel.app/)
