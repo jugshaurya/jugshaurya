@@ -1,78 +1,76 @@
+<h1 align="center">Hi <img src="https://github.com/nixin72/nixin72/blob/master/wave.gif" height="48px">, I'm Shaurya Singhal</h1>
+<h3 align="center">AI Engineer · System Design (LLD + HLD) · MTS-2 @ Adobe</h3>
 
-<h1 align="center">Hi<img src="https://github.com/nixin72/nixin72/blob/master/wave.gif" height="60px">, I'm Shaurya Singhal</h1>
-<p align="left">
-
+<p align="center">
+  I design systems end to end, from class diagrams and design patterns to distributed, scalable architectures,<br/>
+  and build production GenAI: RAG pipelines, agentic workflows and LLM-powered products.
 </p>
 
-<p align="left">
-  <a href="https://twitter.com/jugshaurya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="jugshaurya" height="30" width="40" /></a>
-  <a href="https://www.linkedin.com/in/jugshaurya/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jugshaurya" height="30" width="40" /></a>
-  <a href="https://medium.com/@shauryasinghal84" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@shauryasinghal84" height="30" width="40" /></a>
-  <a href="https://www.codechef.com/users/jugshaurya" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="jugshaurya" height="30" width="40" /></a>
-  <a href="https://codeforces.com/profile/jugshaurya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="jugshaurya" height="30" width="40" /></a>
-  <a href="https://www.leetcode.com/jugshaurya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="jugshaurya" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/jugshaurya/"><img src="https://img.shields.io/badge/LinkedIn-jugshaurya-0A66C2?logo=linkedin&logoColor=white" /></a>
+  <a href="https://shaurya.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-shaurya.vercel.app-111?logo=vercel&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/jugshaurya/"><img src="https://img.shields.io/badge/LeetCode-Guardian%20(2244)-FFA116?logo=leetcode&logoColor=white" /></a>
+  <a href="https://notes.jugshaurya.vercel.app/docs/intro"><img src="https://img.shields.io/badge/Notes-DSA%20%26%20System%20Design-6E40C9" /></a>
+  <a href="mailto:shauryasinghal84@gmail.com"><img src="https://img.shields.io/badge/Email-shauryasinghal84%40gmail.com-EA4335?logo=gmail&logoColor=white" /></a>
 </p>
 
-### Experience/Achievements/Recent Failures
+---
 
--   Working as **Member of Technical Staff II @Adobe** (Aug 2026 – present): building **RAG pipelines** for AI-powered learning experiences, serverless apps on **AWS Lambda + CloudFront**, and startup-performance / SSR work.
--   Previously **Senior Software Engineer @Info Edge** (Naukri Campus, Jul 2023 – Aug 2026): led recruiter-side frontend architecture, improved **INP by 38% and CLS by 95%** across 10+ high-traffic pages, built Java/Spring Boot subscription APIs handling 10K+ transactions.
--   **LeetCode Guardian** (max rating **2244**, top 1%), best weekly ranks **394** and **460** among 40K+ participants.
--   I completed my **M.C.A Computer Science** from the University of Delhi, Department of Computer Science.
--   **Open source contributor** at
-    -   [**@react-native-elements**](https://github.com/react-native-elements) : Last Contribution in 2021 end, [**9 Merged PRs**](https://github.com/react-native-elements/playground/commits?author=jugshaurya) + [**1 Merged PRs**](https://github.com/react-native-elements/react-native-elements/commits?author=jugshaurya) , 5+ Pending PR so far.
-    -   [**@codingBlocks**](https://github.com/coding-blocks) : Last Contribution in 2020. [**12 Merged PRs**](https://github.com/coding-blocks/gondor/commits?author=jugshaurya) so far.
-        -   [**Ranked 6th in BOSS'20**](https://boss.codingblocks.com/leaderboard/2020)
--   Cleared **Gate'21 with AIR 2547**.
--   **Ranked 632** in Google Roung H 2022, Google Kickstart.
--   Udacity Nanodegree Graduate | React
--   **Recent Failure: GSOC'21**. Couldn't get a slot. Will try again someday💎 as now it is open to everyone and not just students.
+## 🧠 AI Engineering
 
-## About me
+- **RAG in production @ Adobe**: retrieval pipelines that ground LLM answers in 10K+ documents, with **+35% answer relevance** and **40% fewer hallucinations**.
+- **Agentic AI**: tool-calling agents, multi-step orchestration, prompt engineering, evaluation and guardrails.
+- **Shipped LLM features at scale**: AI resume-summary generation at Naukri (+20% resume quality score); RAG exam-prep assistant (Adobe hackathon, approved for development).
+- **Stack**: Python · LLM APIs · vector retrieval · embeddings · AWS Lambda / CloudFront · Claude Code
 
--   🔭 I’m currently working on _GenAI / RAG systems, agentic AI, AWS serverless, and advanced DSA_.
--   🌱 I’m currently learning _backend in Node and Java, Low-Level and High-Level System Design, distributed systems, and DevOps (Docker, Kubernetes, Jenkins, ArgoCD, Terraform)_.
--   🤔 Anyone looking for help can reach out.
--   📫 How to contact me: Feel free to email me at: **shauryasinghal84@gmail.com**
--   📫 Visit my Portfolio - [https://jugshaurya.vercel.app/](https://jugshaurya.vercel.app/)
--   ⚡ Fun fact: _I love JavaScript❤️ but am currently in relationship with C++.🤣_
+## 🏗️ System Design: LLD + HLD
 
-### 🔝 Top Contributed Repo / Opensource
+**Low-Level Design**: object-oriented modelling, SOLID, GoF design patterns (Strategy, Factory, Observer, State, Decorator, Builder…), concurrency and thread-safety, clean, extensible APIs. Typical designs: parking lot, elevator, splitwise, BookMyShow, rate limiter, LRU cache, in-memory KV store, pub-sub.
 
-![](https://github-contributor-stats.vercel.app/api?username=jugshaurya&limit=5&theme=light&combine_all_yearly_contributions=true)
+**High-Level Design**: scalability, sharding and replication, caching (Redis / CDN), queues and event-driven systems, consistency trade-offs (CAP, idempotency, sagas), API gateways, microservices, observability. Typical designs: URL shortener, IRCTC/ticket booking, chat, notification system, news feed, payment / subscription system.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jugshaurya&theme=light&&include_all_commits=true&count_private=true&show_icons=true" alt="jugshaurya" /></p>
+**Applied at work**
+- Led **recruiter-side architecture for Naukri Campus**: scalable hiring workflows for 10K+ freshers, 200K+ users across contests, engagement and assessment platforms.
+- Designed **subscription and quota-distribution APIs** (Java / Spring Boot / MySQL): automated refunds and quota adjustments across 3+ products, 10K+ transactions.
+- **Serverless architecture on AWS** (Lambda + CloudFront) for 50K+ monthly users: 99.9% uptime, 30% lower cost, 40% faster LCP via SSR and progressive loading.
+- Standardized 6+ reusable architecture patterns (feature-based modules, hook abstractions); **INP −38%, CLS −95%** across 10+ high-traffic pages.
 
-## Notes to quickly revise vaious Topics
+## 💼 Experience
 
-##### visit my notes website @ https://notes.jugshaurya.vercel.app/docs/intro
+| Role | Company | When |
+|---|---|---|
+| Member of Technical Staff II | **Adobe** | Aug 2026 – present |
+| Senior Software Engineer | **Info Edge (Naukri Campus)** | Jul 2023 – Aug 2026 |
+| Software Engineer Intern | **Info Edge** | Jan – Jun 2023 |
 
--   [STL](https://notes.jugshaurya.vercel.app/docs/stl)
--   [CPP](https://notes.jugshaurya.vercel.app/docs/cpp)
--   [Algorithms](https://notes.jugshaurya.vercel.app/docs/algo)
--   [Graph Theory + Programming](https://notes.jugshaurya.vercel.app/docs/graphs)
--   [Advance DS for CP](https://notes.jugshaurya.vercel.app/docs/advance-ds_approaches)
--   [Game Theory](https://notes.jugshaurya.vercel.app/docs/gameTheory)
--   [Dynamic Programming](https://notes.jugshaurya.vercel.app/docs/dp)
--   [Maths & Aptitude](https://notes.jugshaurya.vercel.app/docs/maths-and-aptitude)
--   [Interview Question List](https://notes.jugshaurya.vercel.app/docs/questions)
--   [Gatsby](https://notes.jugshaurya.vercel.app/docs/gatsby)
--   [Postgresql](https://notes.jugshaurya.vercel.app/docs/postgresql)
+## 🏆 Highlights
 
-## Want to learn about the Latest Tech?
+- **LeetCode Guardian**, max rating **2244** (top 1%); best weekly ranks 394 and 460 among 40K+ participants
+- Google Kickstart Round H 2022: **rank 632** · GATE'21: **AIR 2547**
+- Open source: 10+ merged PRs at [react-native-elements](https://github.com/react-native-elements/playground/commits?author=jugshaurya), 12 at [Coding Blocks](https://github.com/coding-blocks/gondor/commits?author=jugshaurya) (ranked 6th in BOSS'20)
+- 5-Star annual rating and Quarterly Individual Excellence Award @ Info Edge
+- MCA, Department of Computer Science, University of Delhi
 
--   [Learn Python](https://github.com/jugshaurya/Learn-Python/tree/master/1-Learn-Python)
--   [Learn ML](https://github.com/jugshaurya/Machine-Learning)
+## 🛠️ Tech
 
-### Skills/Languages and Tools
+**Languages**: Python · Java · C++ · TypeScript · JavaScript
+**AI**: RAG · LLM apps · agents and tool calling · embeddings / vector search
+**Backend & infra**: Spring Boot · Node.js · Express · REST · microservices · PostgreSQL · MySQL · MongoDB · Redis · AWS · Docker
+**Frontend**: React · Next.js · React Native
 
-<p align="left"> 
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.gatsbyjs.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gatsbyjs/gatsbyjs-icon.svg" alt="gatsby" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mochajs.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mochajs/mochajs-icon.svg" alt="mocha" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> 
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,ts,js,spring,nodejs,react,nextjs,postgres,mysql,mongodb,redis,aws,docker,git,linux" />
 </p>
 
-## 📚 Recent Blog Posts
+## 📊 GitHub
 
-<img src="https://github-read-medium-git-main.pahlevikun.vercel.app/latest?limit=10&username=@shauryasinghal84&theme=light" alt="Last medium posts">
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jugshaurya&show_icons=true&include_all_commits=true&count_private=true&theme=default&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jugshaurya&layout=compact&hide_border=true" />
+</p>
 
-<!-- -   [Learning Python — Starting with Data Types.](https://medium.com/@shauryasinghal84/learning-python-starting-with-data-types-bc215a24086a)
--   [Difference Between Some Terms that makes you a Better Developer](https://medium.com/@shauryasinghal84/difference-between-some-terms-that-makes-you-a-better-developer-e4da04a74925) -->
+## 📚 Notes I maintain
+
+[notes.jugshaurya.vercel.app](https://notes.jugshaurya.vercel.app/docs/intro): [Algorithms](https://notes.jugshaurya.vercel.app/docs/algo) · [Graphs](https://notes.jugshaurya.vercel.app/docs/graphs) · [DP](https://notes.jugshaurya.vercel.app/docs/dp) · [Advanced DS](https://notes.jugshaurya.vercel.app/docs/advance-ds_approaches) · [C++ / STL](https://notes.jugshaurya.vercel.app/docs/cpp) · [PostgreSQL](https://notes.jugshaurya.vercel.app/docs/postgresql) · [Interview questions](https://notes.jugshaurya.vercel.app/docs/questions)
+
+<p align="center"><i>Open to conversations on AI engineering, system design and forward-deployed roles. Reach out on <a href="https://www.linkedin.com/in/jugshaurya/">LinkedIn</a>.</i></p>
